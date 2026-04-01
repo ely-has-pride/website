@@ -37,7 +37,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: A2) Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       # ============================================================
       # BUILD: Get code and set up environment
